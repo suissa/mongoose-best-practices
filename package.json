@@ -6,6 +6,6 @@
     "start": "node app"
   },
   "dependencies": {
-    "mongoose": "3.6.x"
+    "mongoose": "9.1.x"
   }
 }
